@@ -1,12 +1,12 @@
 {
-  "generated": "18 Dec 2026 03:08 UTC",
+  "generated": "19 Dec 2026 03:08 UTC",
   "climatology": "1971-2000 (NOAA OISSTv2.1)",
   "source": "NOAA OISSTv2.1 / PSL THREDDS",
   "currentWeek": {
-    "dateRange": "03 Dec 2026 ? 09 Dec 2026",
-    "wtio": 1.17,
-    "setio": 1.27,
-    "dmi": -0.1
+    "dateRange": "04 Dec 2026 ? 10 Dec 2026",
+    "wtio": 1.14,
+    "setio": 1.25,
+    "dmi": -0.11
   },
   "dekadal": [
     {
